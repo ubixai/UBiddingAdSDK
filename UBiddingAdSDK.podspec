@@ -1,7 +1,7 @@
 
 Pod::Spec.new do |s|
   s.name             = 'UBiddingAdSDK'
-  s.version          = '4.1.2.13'
+  s.version          = '4.2.0'
   s.summary          = 'UBiddingAdSDK'
   s.homepage         = 'https://www.ubixai.com/product/md'
   s.author           = { 'zhugq' => 'guoqiang.zhu@ubixai.com' }

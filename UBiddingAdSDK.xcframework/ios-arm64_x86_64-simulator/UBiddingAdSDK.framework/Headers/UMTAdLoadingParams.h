@@ -43,6 +43,8 @@ extern NSString *const UMTAdLoadingParamInitExtDic;
 
 /// 自定义底部视图，UIView
 extern NSString *const UMTAdLoadingParamSPCustomBottomView;
+/// 开屏跳过倒计时时长（秒），NSNumber；
+extern NSString *const UMTAdLoadingParamSPSkipTime;
 
 #pragma mark - 插屏广告
 

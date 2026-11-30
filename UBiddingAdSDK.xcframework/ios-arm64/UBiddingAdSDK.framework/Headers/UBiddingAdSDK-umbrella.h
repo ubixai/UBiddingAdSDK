@@ -47,6 +47,7 @@
 #import "UMTMediaBidResult.h"
 #import "UMTNativeAdView.h"
 #import "UMTVideoConfig.h"
+#import "UMTWindowSceneSize.h"
 #import "UMTAdManager+Splash.h"
 #import "UMTSplash.h"
 #import "UMTAdManager+Native.h"

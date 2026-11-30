@@ -31,6 +31,9 @@
 /// 代理，开发者需使用该对象回调事件，Objective-C下自动生成无需设置，Swift需声明
 @property (nonatomic, weak, nullable) id<UMTCustomInterstitialAdapterBridge> bridge;
 
+/// 主动关闭已展示的插屏广告（可选实现）。
+- (void)closeInterstitialAd;
+
 @end
 
 #endif /* UMTCustomInterstitialAdapter_h */

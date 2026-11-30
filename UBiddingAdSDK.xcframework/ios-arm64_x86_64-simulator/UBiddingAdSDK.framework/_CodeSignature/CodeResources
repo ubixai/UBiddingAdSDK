@@ -6,7 +6,7 @@
 	<dict>
 		<key>Headers/UBiddingAdSDK-umbrella.h</key>
 		<data>
-		tDyebf8T0wNHVkYOVHmIg2Y1mFw=
+		jNLog4y69bnhgwEh3G0GFbbFSMs=
 		</data>
 		<key>Headers/UMTAd.h</key>
 		<data>
@@ -14,7 +14,7 @@
 		</data>
 		<key>Headers/UMTAdLoadingParams.h</key>
 		<data>
-		Ask94QlK7lxAHj1KUI1k/lZUe4g=
+		y4Ox2RVFDxWMTsrDs/6SERrvUYU=
 		</data>
 		<key>Headers/UMTAdManager+Banner.h</key>
 		<data>
@@ -42,7 +42,7 @@
 		</data>
 		<key>Headers/UMTAdSDK.h</key>
 		<data>
-		DXk4k+EcFNUZID3ZUm1gt6vJJ00=
+		JHsjydOgMg2Zzfs2oRYig72j7lI=
 		</data>
 		<key>Headers/UMTAdSDKConfiguration.h</key>
 		<data>
@@ -58,7 +58,7 @@
 		</data>
 		<key>Headers/UMTAdnInfo.h</key>
 		<data>
-		HX7lUGRAGp3X8mTFn6f2l06ZnrE=
+		6tmmwFaF8BQzN+aVn825WtJomgk=
 		</data>
 		<key>Headers/UMTAdnMaterial.h</key>
 		<data>
@@ -86,7 +86,7 @@
 		</data>
 		<key>Headers/UMTCustomAdapterDelegate.h</key>
 		<data>
-		+SbbXdiZejeHPjvOsPdeOCslyfg=
+		e4LV63jOdxdiNjlqd0dSDwhJvLU=
 		</data>
 		<key>Headers/UMTCustomBannerAdapter.h</key>
 		<data>
@@ -102,7 +102,7 @@
 		</data>
 		<key>Headers/UMTCustomInterstitialAdapter.h</key>
 		<data>
-		CoMNfr9DkFCEH73dhQWA7M0ld4w=
+		xtmMePBCBeX8Ky24vJ30ngX2RCw=
 		</data>
 		<key>Headers/UMTCustomInterstitialAdapterBridge.h</key>
 		<data>
@@ -198,15 +198,19 @@
 		</data>
 		<key>Headers/UMTSplash.h</key>
 		<data>
-		noBIT6assr1OmiH+RyPyshR9lj4=
+		OMu45g2T4TZNFy+Y2bG11H8QzfY=
 		</data>
 		<key>Headers/UMTVideoConfig.h</key>
 		<data>
 		E94dD3AAMqyzSQfIdkuF+XTSl9c=
 		</data>
+		<key>Headers/UMTWindowSceneSize.h</key>
+		<data>
+		AvhustI3Ujy3eBEbqS62hCGKtpU=
+		</data>
 		<key>Info.plist</key>
 		<data>
-		PPaWAanvmcLPbHo+lFJM2K/75BE=
+		hUjnXoLql7u7ok8sD9DrJnb+fMU=
 		</data>
 		<key>Modules/module.modulemap</key>
 		<data>
@@ -219,7 +223,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			78Dg8f9KwPj5lQRJ71E8JsnTc46fPSAXgg0qVQnmlqs=
+			aS2Vq/e6iSKbjx7z+YlcF2+zDtGJtqowkh1TIMNCWoM=
 			</data>
 		</dict>
 		<key>Headers/UMTAd.h</key>
@@ -233,7 +237,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			e6lrRNOzIzUPz8LYLqrcC5yb9YaUUBqIWOSpo03ztbw=
+			kWa+WFOfg6JMfkyXoFcyEvkyHTP2iPEC6m3CRbWUyaI=
 			</data>
 		</dict>
 		<key>Headers/UMTAdManager+Banner.h</key>
@@ -282,7 +286,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			xEm1hnoN67x9XO/ARxIXJcTF2aQa3XrdXzxv3kYi7KA=
+			PeXEeGKcxVi497rhK2RwXUcLV3nj67UElaTKXbiiM2U=
 			</data>
 		</dict>
 		<key>Headers/UMTAdSDKConfiguration.h</key>
@@ -310,7 +314,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			upaALWtZ8bke+6TiDu97RL8HhSymBcl+CSYrQpHmd5k=
+			jGHwxAnYsAXRNSkMTwZwfRqrsvEl1B0gezAeng2em8U=
 			</data>
 		</dict>
 		<key>Headers/UMTAdnMaterial.h</key>
@@ -359,7 +363,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			di67rQ6L+jUSK8ko60mC+B/m4/SHXD/ahif3AM4Emsg=
+			jHavaRDLxYtJwQc6ebgZEZgcvDnn95QDDWUqVYT4JQc=
 			</data>
 		</dict>
 		<key>Headers/UMTCustomBannerAdapter.h</key>
@@ -387,7 +391,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			7nxSL+JtD4BTgYTyhXctHV4jjABjpvBI8JuDtCmbXMc=
+			g9LN3CDLuzzzkvC/4xabuBgAhJc1NKTPvWcu+JcWJTE=
 			</data>
 		</dict>
 		<key>Headers/UMTCustomInterstitialAdapterBridge.h</key>
@@ -555,7 +559,7 @@
 		<dict>
 			<key>hash2</key>
 			<data>
-			YpFuYsBCoC9uEAIfK+nBn59Lhy4bJ7EpboCwH+gObpU=
+			iD+Gxum6DsnVWMxEHq/Jg7wOGE0h7BoPlt6LG7DGjQA=
 			</data>
 		</dict>
 		<key>Headers/UMTVideoConfig.h</key>
@@ -563,6 +567,13 @@
 			<key>hash2</key>
 			<data>
 			NArDKmjHzY/g46alklHa18BVI0t5eqSeP+tJYqYuPGw=
+			</data>
+		</dict>
+		<key>Headers/UMTWindowSceneSize.h</key>
+		<dict>
+			<key>hash2</key>
+			<data>
+			J/FnHjlLMo1bp31NzGaN2seJ8/q+BLDxtlWSgw5ubxg=
 			</data>
 		</dict>
 		<key>Modules/module.modulemap</key>

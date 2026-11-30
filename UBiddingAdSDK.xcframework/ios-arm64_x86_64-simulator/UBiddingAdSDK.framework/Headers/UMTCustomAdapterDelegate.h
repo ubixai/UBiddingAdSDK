@@ -35,6 +35,10 @@ typedef struct {
 
 @optional
 
+/// 当前广告的广告源请求 ID；普通广告传 nil，Native 传原始广告对象或模板视图。
+/// 不支持或无法对应该对象时返回 nil；只同步读取，不触发请求或改变广告状态。
+- (nullable NSString *)adnRequestIdForAd:(nullable id)ad;
+
 - (NSString *)serverBiddingTokenWithParams:(NSDictionary *)params error:(NSError **)error;
 
 /// 需要传递token以外值时,使用此方法

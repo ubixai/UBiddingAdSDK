@@ -52,6 +52,9 @@ NS_ASSUME_NONNULL_BEGIN
 /// 底部自定义视图，不需要传nil
 @property (nonatomic, strong) UIView *bottomView;
 
+/// 跳过倒计时时长（秒），默认 5s；区间 [3, 15]，小于 3 按 3 生效，大于 15 按 5 生效。发起广告请求前设置有效。
+@property (nonatomic, assign) int skipTime;
+
 /// 加载回调代理对象
 @property (nonatomic, weak) id <UMTSplashDelegate> loadDelegate;
 

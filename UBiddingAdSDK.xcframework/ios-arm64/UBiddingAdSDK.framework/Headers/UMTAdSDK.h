@@ -34,6 +34,7 @@
 #import <UBiddingAdSDK/UMTAdnMaterial.h>
 #import <UBiddingAdSDK/UMTAdLoadingParams.h>
 #import <UBiddingAdSDK/UMTAdnInfo.h>
+#import <UBiddingAdSDK/UMTWindowSceneSize.h>
 
 //! Project version number for UMTAdSDK.
 FOUNDATION_EXPORT double UMTAdSDKVersionNumber;
