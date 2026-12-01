@@ -2,12 +2,12 @@
 
 UBidding 主 SDK。
 
-CocoaPods 版本是 `4.1.2.13`。Swift Package Manager 使用 tag `4.1.2-13`。
+CocoaPods 版本是 `4.2.0`。Swift Package Manager 使用 tag `4.2.0`。
 
 ### 使用 Swift Package Manager
 
 ```swift
-.package(url: "https://github.com/ubixai/UBiddingAdSDK.git", exact: "4.1.2-13")
+.package(url: "https://github.com/ubixai/UBiddingAdSDK.git", exact: "4.2.0")
 ```
 
 添加 product `UBiddingAdSDK` 后这样导入：
