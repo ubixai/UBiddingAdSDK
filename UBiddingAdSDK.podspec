@@ -11,5 +11,5 @@ Pod::Spec.new do |s|
   s.static_framework = true
   s.vendored_frameworks = 'UBiddingAdSDK.xcframework'
 
-  s.dependency 'UBiXDaq'
+  s.dependency 'UBiXDaq', '2.8.1'
 end
